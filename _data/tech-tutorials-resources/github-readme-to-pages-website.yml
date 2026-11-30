@@ -1,0 +1,68 @@
+# GitHub README to a GitHub Pages Website - SEO and Social Sharing Metadata
+
+title: "GitHub README to a GitHub Pages Website | Build a Portfolio with Jekyll | Madhurima Rawat"
+
+permalink: /github-readme-to-pages-website
+
+description: >-
+    Learn how to turn your GitHub README into a live portfolio website using
+    GitHub Pages, Jekyll, and Markdown. Follow a step-by-step guide to create
+    a GitHub repository, prepare portfolio content, configure _config.yml,
+    explore 13 Jekyll themes with live previews, organize website files,
+    and publish your portfolio for free using GitHub Pages.
+
+date: "2026-11-30"
+last_modified: "2026-11-30"
+
+image: "https://img.oercommons.org/780x780/oercommons/media/courseware/lesson/image/Screenshot_2023-09-03_at_2.09.12_PM_Oq1Qx2q.png"
+image_alt: "Illustration representing a GitHub README transformed into a portfolio website using GitHub Pages, Jekyll, and Markdown"
+
+author: "Madhurima Rawat"
+robots: "index, follow"
+
+keywords: >-
+    GitHub README to website, GitHub README to GitHub Pages,
+    convert GitHub README into website, GitHub README portfolio,
+    GitHub Pages tutorial, GitHub Pages website,
+    create portfolio website with GitHub Pages,
+    free portfolio website hosting, GitHub Pages portfolio,
+    Jekyll tutorial, Jekyll static site generator,
+    Jekyll portfolio website, Jekyll themes,
+    official GitHub Pages themes, Jekyll theme preview,
+    GitHub Pages supported themes, Markdown portfolio,
+    README.md as homepage, GitHub README homepage,
+    Jekyll _config.yml, GitHub Pages configuration,
+    GitHub Pages deployment, publish website on GitHub,
+    GitHub project website, GitHub user website,
+    developer portfolio website, personal portfolio website,
+    Markdown website, static website hosting,
+    GitHub Pages with Jekyll, GitHub Pages customization,
+    Architect theme, Cayman theme, Minima theme,
+    Minimal theme, Midnight theme, Developer Resources Hub,
+    web development tutorial, Madhurima Mindscape
+
+# Open Graph Metadata
+
+og_title: "GitHub README to a GitHub Pages Website: Complete Portfolio Tutorial"
+
+og_type: "article"
+
+og_description: >-
+    Turn your GitHub README into a live portfolio website using GitHub Pages,
+    Jekyll, and Markdown. Learn repository setup, Jekyll configuration,
+    13 official GitHub Pages themes, and free website deployment.
+
+# Twitter/X Card Metadata
+
+twitter_card: "summary_large_image"
+
+twitter_title: "GitHub README to a GitHub Pages Website"
+
+twitter_description: >-
+    Build a free portfolio website from your GitHub README using Jekyll
+    and GitHub Pages. Explore 13 themes, configure your website,
+    and publish your portfolio step by step.
+
+# Favicon
+
+favicon: "images/Logo.png"

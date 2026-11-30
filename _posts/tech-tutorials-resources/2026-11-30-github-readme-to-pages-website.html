@@ -1,0 +1,1167 @@
+---
+layout: blog
+permalink: /github-readme-to-pages-website
+seo: tech-tutorials-resources/github-readme-to-pages-website
+
+categories:
+- Tech Tutorials and Resources
+
+tags:
+- GitHub
+- GitHub Pages
+- GitHub README
+- Jekyll
+- Markdown
+- Portfolio Website
+- Web Development
+- Static Websites
+- Jekyll Themes
+- Developer Portfolio
+---
+
+<!-- **********************************************************************
+* File: github-readme-to-pages-website.html
+* Description:
+*   Convert GitHub README content into a live portfolio website
+*   using Markdown, Jekyll, GitHub Pages, and ready-made themes.
+********************************************************************** -->
+
+<top>
+    <h2>GitHub README to GitHub Pages Website</h2>
+
+    <div class="line-below"></div>
+    <p class="date-class">November 30, 2026</p>
+</top>
+
+<section class="intro">
+
+    <div>
+
+        <p class="dropcap">
+            Have you ever wanted to create your own professional portfolio website without spending hours writing HTML,
+            CSS, and JavaScript? What if you could simply use the content you have already written in your GitHub README
+            and turn it into a live website?
+        </p>
+
+        <p>
+            With <strong>GitHub Pages</strong> and <strong>Jekyll</strong>, you can do exactly that! GitHub Pages
+            provides free static website hosting, while Jekyll converts Markdown files into a fully functional website.
+        </p>
+
+        <p>
+            You can write your portfolio content using simple Markdown, organize your projects and professional
+            information, select a Jekyll theme, configure your repository, and publish your website directly through
+            GitHub Pages.
+        </p>
+
+        <p>
+            The best part? You do not need to build the entire website from scratch. You can start with your existing
+            README content, use it as your website homepage, and customize the appearance using one of the available
+            Jekyll themes.
+        </p>
+
+        <blockquote>
+            <strong>My tip:</strong> If you already maintain a GitHub profile or repository README, you have a great
+            starting point for building your personal portfolio website.
+        </blockquote>
+
+    </div>
+
+</section>
+
+<section class="self-help">
+
+    <div class="tip-item">
+
+        <h3>💎 1. Understanding GitHub Pages and Jekyll</h3>
+
+        <p>
+            Before getting started, let's understand the two technologies that make this possible.
+        </p>
+
+        <h4>🌐 GitHub Pages</h4>
+
+        <p>
+            <strong>GitHub Pages</strong> is a free static website hosting service provided by GitHub. It allows you to
+            publish websites directly from a GitHub repository.
+        </p>
+
+        <p>
+            You can use it to host personal portfolios, project documentation, blogs, landing pages, and other static
+            websites.
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer" class="link">GitHub
+                    Pages</a> – Learn about free website hosting through GitHub.
+            </li>
+            <li>
+                <a href="https://docs.github.com/en/pages" target="_blank" rel="noopener noreferrer" class="link">GitHub
+                    Pages Documentation</a> – Explore publishing and configuration instructions.
+            </li>
+        </ul>
+
+        <h4>💎 Jekyll</h4>
+
+        <p>
+            <strong>Jekyll</strong> is a powerful static site generator built with Ruby. It transforms plain-text
+            content, such as Markdown files, into static websites and blogs using templates, layouts, and themes.
+        </p>
+
+        <p>
+            It supports layouts, themes, configuration files, collections, and other features that help you organize and
+            publish website content.
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://github.com/jekyll" target="_blank" rel="noopener noreferrer" class="link">Jekyll</a>
+                – Explore the Jekyll organization and its projects on GitHub.
+            </li>
+            <li>
+                <a href="https://github.com/jekyll/jekyll" target="_blank" rel="noopener noreferrer" class="link">Jekyll
+                    GitHub Repository</a> – Explore the source code, documentation, and development of Jekyll.
+            </li>
+            <li>
+                <a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer" class="link">Jekyll Official
+                    Website</a> – Learn about Jekyll features and documentation.
+            </li>
+        </ul>
+
+        <blockquote>
+            <strong>💡 Useful Feature:</strong> You can use your repository's README content as your GitHub Pages
+            homepage with Jekyll. This lets you maintain your
+            portfolio content in one Markdown file.
+        </blockquote>
+
+    </div>
+
+    <div class="tip-item">
+
+        <h3>🚀 2. Create a GitHub Repository for Your Portfolio</h3>
+
+        <p>
+            First, create a new repository on GitHub where you will store your portfolio content and website files.
+        </p>
+
+        <h4>Step 1: Create a Repository</h4>
+
+        <ol>
+            <li>Sign in to your GitHub account.</li>
+            <li>Click the <strong>New repository</strong> option.</li>
+            <li>Enter a repository name, such as <code>My-Portfolio</code>.</li>
+            <li>Choose whether the repository should be public or private, keeping in mind that public repositories are
+                suitable for publicly accessible portfolio source files.</li>
+            <li>Initialize it with a README file if you want.</li>
+            <li>Click <strong>Create repository</strong>.</li>
+        </ol>
+
+        <p>
+            You can use any suitable repository name for a project site. If you want a personal user website at
+            <code>https://YOUR-USERNAME.github.io/</code>, create a repository named
+            <code>YOUR-USERNAME.github.io</code>.
+        </p>
+
+        <h4>Step 2: Prepare Your Portfolio Content</h4>
+
+        <p>
+            Your portfolio can include the following sections:
+        </p>
+
+        <ul>
+            <li><strong>About Me:</strong> Your name, introduction, and professional summary.</li>
+            <li><strong>Skills:</strong> Programming languages, frameworks, and tools.</li>
+            <li><strong>Projects:</strong> Project descriptions, technologies, and GitHub links.</li>
+            <li><strong>Experience:</strong> Work experience, internships, and contributions.</li>
+            <li><strong>Education:</strong> Academic background and qualifications.</li>
+            <li><strong>Certifications:</strong> Courses and professional certifications.</li>
+            <li><strong>Research:</strong> Publications, papers, and research contributions.</li>
+            <li><strong>Achievements:</strong> Awards, accomplishments, and milestones.</li>
+            <li><strong>Contact:</strong> Email and professional social links.</li>
+        </ul>
+
+    </div>
+
+    <div class="tip-item">
+
+        <h3>📝 3. Convert Your GitHub README into Markdown Portfolio Content</h3>
+
+        <p>
+            This is the most important step. Instead of creating a portfolio website using HTML from scratch, you can
+            write your portfolio content using Markdown.
+        </p>
+
+        <p>
+            Markdown is a lightweight markup language supported by GitHub. It makes it easy to add headings, paragraphs,
+            images, links, lists, tables, and code blocks.
+        </p>
+
+        <p>
+            If you already have a well-organized GitHub README, you can use its content and convert it into a
+            portfolio-style Markdown document.
+        </p>
+
+        <h4>Example: Portfolio Content in Markdown</h4>
+
+        <p>
+            Create a file named <code>README.md</code> in your repository. You can use the following structure as a
+            starting point:
+        </p>
+
+        <pre><code># Hi, I'm Your Name! 👋
+
+### Developer | Technology Enthusiast | Lifelong Learner
+
+Welcome to my personal portfolio!
+
+I enjoy building useful applications, exploring new technologies,
+and solving real-world problems through software development.
+
+---
+
+## 👩‍💻 About Me
+
+I am a developer interested in software engineering,
+web development, and emerging technologies.
+
+I enjoy learning, experimenting, and working on
+projects that help me grow professionally.
+
+---
+
+## 🛠️ Technical Skills
+
+- Programming: Python, Java, JavaScript
+- Web Development: HTML, CSS, React
+- Database: MySQL, MongoDB
+- Tools: Git, GitHub, VS Code
+
+---
+
+## 🚀 Projects
+
+### Project One
+
+A short description of the project, its purpose,
+and the technologies used.
+
+- Technologies: Python, Flask, MySQL
+- GitHub: [View Repository](https://github.com/USERNAME/PROJECT)
+
+### Project Two
+
+A short description of another project.
+
+- Technologies: HTML, CSS, JavaScript
+- GitHub: [View Repository](https://github.com/USERNAME/PROJECT)
+
+---
+
+## 🎓 Education
+
+| Qualification | Institution | Year |
+|---|---|---|
+| Degree | University Name | 20XX |
+| Certification | Training Provider | 20XX |
+
+---
+
+## 📜 Certifications
+
+- Certification One
+- Certification Two
+- Certification Three
+
+---
+
+## 🔗 Connect With Me
+
+- [GitHub](https://github.com/USERNAME)
+- [LinkedIn](https://www.linkedin.com/in/USERNAME)
+- [Portfolio](https://USERNAME.github.io)
+
+---
+
+Thanks for visiting my portfolio! 😊</code></pre>
+
+        <p>
+            Remember to replace all placeholder content, including names,
+            URLs, skills, project descriptions, and other sample information,
+            with your own details to make the portfolio reflect your experience
+            and work.
+        </p>
+
+        <h4>What Can You Add Using Markdown?</h4>
+
+        <ul>
+            <li><strong>Headings:</strong> Use <code>#</code>, <code>##</code>, and <code>###</code> to organize
+                sections.</li>
+            <li><strong>Bold text:</strong> Use <code>**text**</code> to highlight important information.</li>
+            <li><strong>Links:</strong> Use <code>[Link Text](URL)</code> to add project and social links.</li>
+            <li><strong>Images:</strong> Use <code>![Description](image-path)</code> to add photographs or project
+                images.</li>
+            <li><strong>Lists:</strong> Use <code>-</code> or numbered items to organize information.</li>
+            <li><strong>Tables:</strong> Use Markdown tables to present education, experience, and other structured
+                information.</li>
+        </ul>
+
+        <blockquote>
+            <strong>Important:</strong> You can use <code>README.md</code> as the main file for your portfolio.
+            When your GitHub Pages site is configured to publish from the repository root, GitHub Pages can use
+            the root <code>README.md</code> as the website's homepage. You do not need to create a separate
+            <code>index.md</code> or <code>index.html</code> file.
+        </blockquote>
+
+        <h4>Use README.md as Your Portfolio Homepage</h4>
+
+        <p>
+            Keep your portfolio content directly in the root <code>README.md</code> file. You can write your
+            introduction, skills, projects, experience, contact information, and other portfolio sections using
+            Markdown. This keeps your content in one place without requiring duplicate files.
+        </p>
+
+        <p>
+            If you prefer to create a separate, customized homepage, you can optionally add an
+            <code>index.md</code> or <code>index.html</code> file to your repository root. This is useful when
+            you want more control over the website's layout or want to use a custom Jekyll layout.
+            Otherwise, you can keep using <code>README.md</code>.
+        </p>
+
+        <p>
+            Jekyll will include the contents of <code>README.md</code> when generating your website homepage. You can
+            continue
+            editing just the README, and the website will display the updated content after the next successful
+            deployment.
+        </p>
+
+    </div>
+
+    <div class="tip-item">
+
+        <h3>⚙️ 4. Configure Your Website Using _config.yml</h3>
+
+        <p>
+            Once your Markdown homepage is ready, you can configure Jekyll using a file named
+            <code>_config.yml</code> in the root directory of your repository.
+        </p>
+
+        <p>
+            This file contains the website title, description, URL, theme selection, author details, and other
+            configuration settings.
+        </p>
+
+        <h4>Example: _config.yml</h4>
+
+        <pre><code># ==========================================
+# Personal Portfolio Website
+# ==========================================
+
+title: "My Personal Portfolio"
+
+description: >-
+  My professional portfolio showcasing projects,
+  technical skills, education, and experience.
+
+# Website URL
+url: "https://YOUR-USERNAME.github.io"
+
+# Repository path for a project website.
+# Use an empty string for a user/organization website.
+baseurl: "/My-Portfolio"
+
+# Author details
+author:
+  name: "Your Name"
+
+# Jekyll theme
+theme: jekyll-theme-minimal
+
+# Markdown configuration
+markdown: kramdown
+highlighter: rouge
+
+# Permalinks
+permalink: pretty
+
+# Exclude development files
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor</code></pre>
+
+        <h4>Important Configuration Values</h4>
+
+        <ul>
+            <li><strong>title:</strong> Defines the website title.</li>
+            <li><strong>description:</strong> Provides a short description of your portfolio.</li>
+            <li><strong>url:</strong> Specifies your GitHub Pages website's base domain.</li>
+            <li><strong>baseurl:</strong> Specifies the repository path for a project website. Use an empty string for a
+                user or organization website.</li>
+            <li><strong>author:</strong> Stores your author or portfolio owner information.</li>
+            <li><strong>theme:</strong> Selects the Jekyll theme.</li>
+            <li><strong>markdown:</strong> Specifies the Markdown processor.</li>
+        </ul>
+
+        <p>
+            You can change the theme by updating the <code>theme</code> value. For example:
+        </p>
+
+        <pre><code>theme: jekyll-theme-cayman</code></pre>
+
+        <p>
+            Make sure the theme is supported by your GitHub Pages publishing setup. For supported GitHub Pages themes,
+            use the official documentation and theme repository instructions.
+        </p>
+
+        <p>
+            <a href="https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll" target="_blank"
+                rel="noopener noreferrer" class="link">GitHub Pages: Setting up a Jekyll site</a>
+        </p>
+
+        <blockquote>
+            <strong>Note:</strong> A basic GitHub Pages site does not always require a custom
+            <code>_config.yml</code>. You can start with a README file and add configuration when you need to
+            customize Jekyll settings, select a theme, or manage other build options.
+        </blockquote>
+
+    </div>
+
+    <div class="tip-item">
+
+        <h3>🎨 5. Explore Jekyll Themes with Live Previews</h3>
+
+        <p>
+            One of the biggest advantages of Jekyll is that you can change the appearance of your website without
+            redesigning the entire page.
+        </p>
+
+        <p>
+            GitHub Pages supports a collection of official themes. Each theme provides a different visual style, layout,
+            and presentation.
+        </p>
+
+        <p>
+            Below are some popular Jekyll themes. You can explore each live preview inside the article and decide which
+            design best suits your portfolio.
+        </p>
+
+
+        <h4>1. Architect</h4>
+
+        <p>
+            A clean and structured theme with a professional project-documentation style. It works well for developer
+            portfolios, technical projects, and documentation websites.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-architect</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/architect/" title="Jekyll Architect Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/architect" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/architect/" target="_blank" rel="noopener noreferrer"
+                class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>2. Cayman</h4>
+
+        <p>
+            A modern, minimal theme with a prominent header and a clean content layout. It is suitable for personal
+            portfolios, project pages, and simple landing pages.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-cayman</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/cayman/" title="Jekyll Cayman Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/cayman" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/cayman/" target="_blank" rel="noopener noreferrer" class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>3. Dinky</h4>
+
+        <p>
+            A compact and straightforward theme with a simple layout. It is a good option for lightweight personal
+            websites and small project documentation pages.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-dinky</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/dinky/" title="Jekyll Dinky Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/dinky" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/dinky/" target="_blank" rel="noopener noreferrer" class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>4. Hacker</h4>
+
+        <p>
+            A dark, terminal-inspired theme with a distinctive developer aesthetic. It is particularly suitable for
+            programming projects, open-source repositories, and technology-focused portfolios.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-hacker</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/hacker/" title="Jekyll Hacker Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/hacker" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/hacker/" target="_blank" rel="noopener noreferrer" class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>5. Leap Day</h4>
+
+        <p>
+            A visually distinctive theme with a decorative header and structured content presentation. It can be used
+            for personal websites, project showcases, and documentation.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-leap-day</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/leap-day/" title="Jekyll Leap Day Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/leap-day" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/leap-day/" target="_blank" rel="noopener noreferrer"
+                class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>6. Merlot</h4>
+
+        <p>
+            A stylish theme with a rich visual appearance and decorative design elements. It is useful for personal
+            project pages and content-focused websites where you want a more distinctive look.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-merlot</code></p>
+
+        <div class="jekyll-theme-preview merlot">
+            <iframe src="https://pages-themes.github.io/merlot/" title="Jekyll Merlot Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/merlot" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/merlot/" target="_blank" rel="noopener noreferrer" class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>7. Midnight</h4>
+
+        <p>
+            A dark-themed design with a sleek, minimal appearance. It is a good choice for developers who prefer a dark
+            interface for technical portfolios and project documentation.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-midnight</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/midnight/" title="Jekyll Midnight Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/midnight" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/midnight/" target="_blank" rel="noopener noreferrer"
+                class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>8. Minima</h4>
+
+        <p>
+            A simple and elegant theme designed primarily for blogs and content-driven websites. It offers a clean
+            reading experience and is suitable for portfolios that include articles, updates, and personal writing.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: minima</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://jekyll.github.io/minima/" title="Jekyll Minima Theme Preview" loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/jekyll/minima" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://jekyll.github.io/minima/" target="_blank" rel="noopener noreferrer" class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>9. Minimal</h4>
+
+        <p>
+            A clean and lightweight theme that keeps the focus on your content. It is a suitable choice for
+            professional profiles, simple portfolios, and project documentation.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-minimal</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/minimal/" title="Jekyll Minimal Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/minimal" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/minimal/" target="_blank" rel="noopener noreferrer"
+                class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>10. Modernist</h4>
+
+        <p>
+            A modern, minimal design with a distinctive layout. It works well for developers who want their project
+            descriptions and technical content to remain the primary focus.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-modernist</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/modernist/" title="Jekyll Modernist Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/modernist" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/modernist/" target="_blank" rel="noopener noreferrer"
+                class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>11. Slate</h4>
+
+        <p>
+            A bold, dark visual style with a clear content layout. It is suitable for project showcases and technical
+            websites that benefit from a strong visual identity.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-slate</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/slate/" title="Jekyll Slate Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/slate" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/slate/" target="_blank" rel="noopener noreferrer" class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>12. Tactile</h4>
+
+        <p>
+            A distinctive theme with a tactile, polished appearance. It can be used for personal websites and project
+            pages where you want a different style from a conventional documentation layout.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-tactile</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/tactile/" title="Jekyll Tactile Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/tactile" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/tactile/" target="_blank" rel="noopener noreferrer"
+                class="link">Live
+                Demo</a>
+        </p>
+
+        <h4>13. Time Machine</h4>
+
+        <p>
+            A visually expressive theme with a distinctive vintage-inspired appearance. It can help project pages and
+            personal websites stand out from more conventional layouts.
+        </p>
+
+        <p><strong>Theme configuration:</strong> <code>theme: jekyll-theme-time-machine</code></p>
+
+        <div class="jekyll-theme-preview">
+            <iframe src="https://pages-themes.github.io/time-machine/" title="Jekyll Time Machine Theme Preview"
+                loading="lazy"></iframe>
+        </div>
+
+        <p class="theme-links">
+            <a href="https://github.com/pages-themes/time-machine" target="_blank" rel="noopener noreferrer"
+                class="link">Repository</a>
+            |
+            <a href="https://pages-themes.github.io/time-machine/" target="_blank" rel="noopener noreferrer"
+                class="link">Live
+                Demo</a>
+        </p>
+
+        <p>
+            <strong>Explore all official GitHub Pages themes:</strong>
+            <a href="https://pages.github.com/themes/" target="_blank" rel="noopener noreferrer" class="link">GitHub
+                Pages Themes</a>.
+        </p>
+
+        <p>
+            <strong>Official Guide:</strong>
+            <a href="https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll"
+                target="_blank" rel="noopener noreferrer" class="link">Adding a theme to your GitHub Pages site using
+                Jekyll</a>.
+        </p>
+
+        <p>
+            To change your GitHub Pages theme, add the corresponding theme code to your <code>_config.yml</code> file.
+            For example:
+        </p>
+
+        <pre><code>theme: jekyll-theme-midnight</code></pre>
+
+    </div>
+
+    <div class="tip-item">
+
+        <h3>📂 6. Organize Your Portfolio Repository</h3>
+
+        <p>
+            After preparing your Markdown content and selecting a theme, organize the files in your GitHub repository.
+        </p>
+
+        <p>
+            A simple project repository can look like this:
+        </p>
+
+        <pre><code>My-Portfolio/
+│
+├── README.md
+├── _config.yml
+│
+├── assets/
+│   ├── images/
+│   │   └── profile.png
+│   └── files/
+│       └── resume.pdf
+│
+└── .gitignore</code></pre>
+
+        <h4>Purpose of Each File</h4>
+
+        <ul>
+            <li><strong>README.md:</strong> Displays the project or portfolio description on your GitHub repository
+                page. It can also be used as website content.</li>
+            <li><strong>_config.yml:</strong> Stores Jekyll configuration and theme settings.</li>
+            <li><strong>assets/images/:</strong> Stores your profile picture and project images.</li>
+            <li><strong>assets/files/:</strong> Stores downloadable files such as your resume.</li>
+        </ul>
+
+    </div>
+
+    <div class="tip-item">
+
+        <h3>🚀 7. Publish Your Website Using GitHub Pages</h3>
+
+        <p>
+            Once your Markdown homepage and Jekyll configuration are ready, you can publish your portfolio using
+            GitHub Pages. GitHub Pages can build and deploy your website directly from your repository.
+        </p>
+
+        <h4>⚙️ Step 1: Enable GitHub Pages</h4>
+
+        <ol>
+            <li>Open your GitHub repository.</li>
+            <li>Navigate to <strong>Settings</strong>.</li>
+            <li>From the left sidebar, select <strong>Pages</strong> under the Code and automation section.</li>
+            <li>Under <strong>Build and deployment</strong>, locate the <strong>Source</strong> option.</li>
+            <li>Select <strong>Deploy from a branch</strong>.</li>
+            <li>Under <strong>Branch</strong>, select:
+                <ul>
+                    <li>Branch: <code>main</code></li>
+                    <li>Folder: <code>/ (root)</code></li>
+                </ul>
+            </li>
+            <li>Click <strong>Save</strong>.</li>
+        </ol>
+
+        <p>
+            GitHub will automatically start building and deploying your website. You can monitor the deployment
+            progress from the repository's <strong>Actions</strong> tab.
+        </p>
+
+        <p>
+            After enabling GitHub Pages, your website may take a few minutes
+            to build and become publicly available. You can monitor the build
+            and deployment progress in the <strong>Actions</strong> tab of
+            your GitHub repository. If the deployment fails, check the build
+            logs for errors and fix them before trying again.
+        </p>
+
+        <blockquote>
+            <strong>Important:</strong> For branch-based publishing from the repository root, make sure the publishing
+            source contains a homepage file such as <code>README.md</code>.
+        </blockquote>
+
+        <h4>Do You Need _config.yml?</h4>
+
+        <p>
+            You can publish a basic GitHub Pages website without creating a custom <code>_config.yml</code> file.
+            However, the configuration file is useful when you want to customize the Jekyll website.
+        </p>
+
+        <ul>
+            <li><strong><code>README.md</code>:</strong> Stores your repository documentation and portfolio content.
+                You can use its content in your website homepage.</li>
+            <li><strong><code>_config.yml</code>:</strong> Provides optional Jekyll configuration, including theme
+                selection, site information, plugins, and other build settings.</li>
+        </ul>
+
+        <p>
+            For a straightforward portfolio, start with <code>README.md</code> and optionally
+            <code>_config.yml</code>. You can add more advanced configuration as your website grows.
+        </p>
+
+        <h4>🌐 Step 2: Access Your GitHub Pages Website</h4>
+
+        <p>
+            After successful deployment, GitHub will generate a website URL for your repository.
+        </p>
+
+        <p>
+            For a project repository, the website URL generally follows this format:
+        </p>
+
+        <pre><code>https://YOUR-USERNAME.github.io/REPOSITORY-NAME/</code></pre>
+
+        <p>
+            If you created a user or organization site repository named <code>YOUR-USERNAME.github.io</code>, the
+            website URL will be:
+        </p>
+
+        <pre><code>https://YOUR-USERNAME.github.io/</code></pre>
+
+        <h4>🌐 Example: Developer Resources Hub</h4>
+
+        <p>
+            For example, consider the <strong>Developer Resources Hub</strong> repository:
+        </p>
+
+        <ul>
+            <li><strong>Repository:</strong>
+                <a href="https://github.com/madhurimarawat/Developer-Resources-Hub" target="_blank"
+                    rel="noopener noreferrer" class="link">Developer Resources Hub on GitHub</a>
+            </li>
+            <li><strong>Live Website:</strong>
+                <a href="https://madhurimarawat.github.io/Developer-Resources-Hub/" target="_blank"
+                    rel="noopener noreferrer" class="link">Developer Resources Hub Website</a>
+            </li>
+        </ul>
+
+        <p>
+            This example demonstrates how a GitHub repository can also have a publicly accessible website through
+            GitHub Pages.
+        </p>
+
+        <h4>🔗 Step 3: Add Your Website Link to the Repository</h4>
+
+        <p>
+            Once your website is published, you can display its URL in the About section of your GitHub repository.
+        </p>
+
+        <ol>
+            <li>Go to your repository's <strong>About</strong> section.</li>
+            <li>Click the <strong>⚙️ Gear icon</strong>.</li>
+            <li>Enter your website URL in the <strong>Website</strong> field.</li>
+            <li>If available, select the <strong>Use your GitHub Pages website</strong> checkbox to automatically add
+                your GitHub Pages website URL.</li>
+            <li>Click <strong>Save changes</strong>.</li>
+        </ol>
+
+        <p>
+            Your live website link will now appear in the repository's About section, making it easier for visitors to
+            discover your portfolio.
+        </p>
+
+        <h4>✅ Step 4: Verify Your Website</h4>
+
+        <ul>
+            <li>Open the published website URL.</li>
+            <li>Check that the homepage content appears correctly.</li>
+            <li>Verify that images and links work.</li>
+            <li>Check that the selected theme is applied.</li>
+            <li>Test the website on mobile and desktop screens.</li>
+        </ul>
+
+        <p>
+            Whenever you update and push changes to the publishing branch, GitHub Pages can rebuild and publish the
+            updated website.
+        </p>
+
+        <p>
+            <strong>Official documentation:</strong>
+            <a href="https://docs.github.com/en/pages" target="_blank" rel="noopener noreferrer" class="link">GitHub
+                Pages Documentation</a>.
+        </p>
+
+    </div>
+
+    <div class="tip-item">
+
+        <h3>⚙️ 8. Advanced Jekyll Configuration Example</h3>
+
+        <p>
+            You can customize your GitHub Pages website using the <code>_config.yml</code> file. The following is an
+            example configuration for a GitHub Pages project site using the Midnight theme.
+        </p>
+
+        <h4>Example: Developer Resources Hub _config.yml</h4>
+
+        <pre><code># ==========================================
+# Developer Resources Hub
+# Jekyll + Midnight Theme
+# ==========================================
+
+# ------------------------------------------
+# Site Information
+# ------------------------------------------
+
+title: "Developer Resources Hub"
+tagline: "Curated collection of developer resources"
+
+description: >-
+  A comprehensive collection of valuable resources for developers,
+  covering job preparation, programming, frontend, backend,
+  AI, machine learning, IoT, databases, and much more.
+
+# Website URL and repository path
+url: "https://madhurimarawat.github.io"
+baseurl: "/Developer-Resources-Hub"
+
+# ------------------------------------------
+# Author Information
+# ------------------------------------------
+
+author:
+  name: "Madhurima Rawat"
+
+# ------------------------------------------
+# Repository Information
+# ------------------------------------------
+
+repository: madhurimarawat/Developer-Resources-Hub
+
+# ------------------------------------------
+# Language and Localization
+# ------------------------------------------
+
+lang: en-US
+timezone: Asia/Kolkata
+
+# ------------------------------------------
+# Theme Configuration
+# ------------------------------------------
+
+theme: jekyll-theme-midnight
+
+# Display the GitHub repository download links
+show_downloads: true
+
+# ------------------------------------------
+# SEO and Social Sharing
+# ------------------------------------------
+
+image: "https://raw.githubusercontent.com/madhurimarawat/Developer-Resources-Hub/main/images/developers_resources_hub_illustration.PNG"
+
+social:
+  name: "Madhurima Rawat"
+  links:
+    - "https://github.com/madhurimarawat"
+
+# ------------------------------------------
+# Markdown and Code Highlighting
+# ------------------------------------------
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+# ------------------------------------------
+# Permalinks and Build Settings
+# ------------------------------------------
+
+permalink: pretty
+
+# ------------------------------------------
+# Files and Directories to Exclude
+# ------------------------------------------
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .github
+  - .gitignore
+  - LICENSE
+  - CONTRIBUTING.md</code></pre>
+
+        <h4>Understanding the Configuration</h4>
+
+        <ul>
+            <li><strong>Site Information:</strong> Defines the website title, tagline, and description.</li>
+            <li><strong>URL and baseurl:</strong> Specify the main GitHub Pages domain and repository path.</li>
+            <li><strong>Author Information:</strong> Stores the website owner's details.</li>
+            <li><strong>Repository Information:</strong> Identifies the GitHub repository associated with the website.
+            </li>
+            <li><strong>Language and Localization:</strong> Defines the website language and timezone.</li>
+            <li><strong>Theme Configuration:</strong> Selects the Jekyll theme and controls theme-specific settings.
+            </li>
+            <li><strong>SEO and Social Sharing:</strong> Provides information that compatible plugins or templates can
+                use for search and social metadata.</li>
+            <li><strong>Markdown and Code Highlighting:</strong> Configures Markdown processing and code highlighting.
+            </li>
+            <li><strong>Exclude:</strong> Specifies files and directories that should not be copied into the generated
+                website.</li>
+        </ul>
+
+        <blockquote>
+            <strong>Note:</strong> Configuration keys such as <code>tagline</code> and
+            <code>repository</code> are custom metadata fields. They are not automatically
+            displayed by every Jekyll theme; displaying them may require a compatible
+            layout or template that accesses these values using Liquid. Also, GitHub Pages
+            supports a defined set of plugins and dependencies, so check the official
+            documentation before adding additional plugins.
+        </blockquote>
+
+    </div>
+
+    <div class="tip-item">
+
+        <h3>🎉 9. Your Portfolio Website Is Ready!</h3>
+
+        <p>
+            That's it! You have successfully transformed your GitHub portfolio content into a live website using
+            Markdown, Jekyll, and GitHub Pages.
+        </p>
+
+        <p>
+            Your workflow is simple:
+        </p>
+
+        <ol>
+            <li><strong>Write:</strong> Prepare your portfolio content in <code>README.md</code> using Markdown.</li>
+            <li><strong>Configure:</strong> Add <code>_config.yml</code> when you need site settings and your preferred
+                Jekyll theme.</li>
+            <li><strong>Deploy:</strong> Enable GitHub Pages from your repository settings.</li>
+            <li><strong>Publish:</strong> Open your live GitHub Pages URL and share your portfolio!</li>
+        </ol>
+
+        <p>
+            You can continue improving your website by adding project screenshots, resume links, social profiles,
+            certifications, and new achievements.
+        </p>
+
+        <blockquote>
+            Your GitHub README can be more than repository documentation. With a little Markdown, a Jekyll homepage,
+            and GitHub Pages configuration, it can become the foundation of your professional portfolio website.
+        </blockquote>
+
+    </div>
+
+</section>
+
+<section class="conclusion">
+
+    <h3>🎯 Conclusion</h3>
+
+    <p>
+        Creating a professional portfolio website does not have to be complicated. If you already have your information
+        in a GitHub README, you can use that content and publish it as a website using GitHub Pages and Jekyll.
+    </p>
+
+    <p>
+        Start by writing your portfolio content in
+        <code>README.md</code>, configure your website using
+        <code>_config.yml</code> when needed, and choose a theme
+        that matches your preferred design.
+    </p>
+
+    <p>
+        Finally, enable GitHub Pages from your repository settings and let GitHub build and publish your website.
+        After deployment, you can share the generated URL or add it to your repository's About section.
+    </p>
+
+    <p>
+        No separate hosting subscription is required for a standard GitHub Pages website, and you can keep updating your
+        portfolio directly through your GitHub repository.
+    </p>
+
+    <p>
+        <strong>Useful Resources:</strong>
+    </p>
+
+    <ul>
+        <li><a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer" class="link">GitHub Pages</a>
+        </li>
+        <li><a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer" class="link">Jekyll Official
+                Website</a></li>
+        <li><a href="https://github.com/jekyll/jekyll" target="_blank" rel="noopener noreferrer" class="link">Jekyll
+                GitHub Repository</a></li>
+        <li><a href="https://docs.github.com/en/pages" target="_blank" rel="noopener noreferrer" class="link">GitHub
+                Pages Documentation</a></li>
+        <li><a href="https://pages.github.com/themes/" target="_blank" rel="noopener noreferrer" class="link">GitHub
+                Pages Themes</a></li>
+        <li><a href="https://github.com/pages-themes" target="_blank" rel="noopener noreferrer" class="link">Official
+                GitHub Pages Theme Repositories</a></li>
+    </ul>
+
+    <p>
+        Happy building! 🚀
+    </p>
+
+</section>

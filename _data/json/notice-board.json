@@ -1,6 +1,18 @@
 {
   "notices": [
     {
+      "date": "2026-11-30",
+      "blogs": [
+        {
+          "title": "GitHub README to a GitHub Pages Website",
+          "text": "Learn how to transform your GitHub README into a portfolio website using GitHub Pages, Jekyll, and Markdown. Follow a step-by-step guide to create a GitHub repository, prepare your portfolio content, configure _config.yml, and explore 13 Jekyll themes with live previews. Discover how to organize your website files and publish your portfolio online for free using GitHub Pages.",
+          "url": "/github-readme-to-pages-website",
+          "icon": "fas fa-globe"
+        }
+      ],
+      "features": []
+    },
+    {
       "date": "2026-11-27",
       "blogs": [],
       "features": [
