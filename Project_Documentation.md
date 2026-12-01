@@ -332,9 +332,11 @@ The Notice Board provides a centralized space for viewing the latest updates acr
 - Eliminates the need to manually maintain gallery image entries whenever new blog posts are added.
 
 **Automation Script:** Extract_YML_Images_Link.py
-**Script Source:** [GitHub – Extract_YML_Images_Link.py](https://github.com/madhurimarawat/Madhurima-Mindscape/blob/main/Extract_YML_Images_Link.py)
+
+**Script Source:** [GitHub - Extract_YML_Images_Link.py](https://raw.githubusercontent.com/madhurimarawat/Madhurima-Mindscape/main/Extract_YML_Images_Link.py)
 
 **Output File:** `_data/json/images_preview_links.json`
+
 **Requirement:** PyYAML (`pip install PyYAML`)
 
 ### **17. Dynamic Related Stories Recommendations**
@@ -499,11 +501,11 @@ The `_includes` directory is divided into `components` and `imports`.
 
 These files contain interface elements that are reused across the website:
 
-- `header.html` – Website navigation header.
-- `footer.html` – Footer with navigation and social links.
-- `icon-hero-section.html` – Icon-based hero section.
-- `post-actions.html` – Reusable article actions.
-- `slider-carousel.html` – Interactive slider and carousel component.
+- `header.html` - Website navigation header.
+- `footer.html` - Footer with navigation and social links.
+- `icon-hero-section.html` - Icon-based hero section.
+- `post-actions.html` - Reusable article actions.
+- `slider-carousel.html` - Interactive slider and carousel component.
 
 **Imports**
 
