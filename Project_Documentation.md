@@ -73,26 +73,26 @@ The website includes:
 
 Madhurima Mindscape uses Jekyll for static site generation and frontend technologies for its design and interactive features.
 
-| Technology | Version / Reference | Purpose |
-|---|---|---|
-| **Jekyll** | Latest Stable | Static site generation and blog management |
-| **Ruby** | Environment Dependent | Jekyll runtime and dependency environment |
-| **Liquid** | Jekyll-integrated | Templates, loops, conditions, and data rendering |
-| **HTML5** | HTML Living Standard | Website structure and content |
-| **CSS3** | CSS3 | Styling, responsive layouts, and visual design |
-| **JavaScript** | ECMAScript | Interactive components and client-side functionality |
-| **YAML** | YAML 1.2 | Website configuration, structured metadata, and SEO data |
-| **Bootstrap** | 5.3.9 | Responsive layouts and interface components |
-| **Font Awesome** | 7.3.1 | Icons used in navigation and blog sections |
-| **jQuery** | 4.0.0 | JavaScript utilities for legacy and custom scripts |
-| **Translate.js** | Latest Available (CDN) | Full-page website translation into supported languages. [GitHub Repository](https://github.com/xnx3/translate) |
-| **LocalStorage** | Web Storage API | Storing saved articles in the browser |
-| **Web Share API** | Browser API | Native content sharing where supported |
-| **Clipboard API** | Browser API | Copying blog links |
-| **Web Speech API** | Browser API | Browser-based multilingual Read Aloud functionality |
-| **XML** | XML 1.0 | RSS feed generation |
-| **Git & GitHub** | Latest Stable | Version control and repository management |
-| **GitHub Pages** | Managed Platform | Website hosting and deployment |
+| Technology         | Version / Reference    | Purpose                                                                                                        |
+| ------------------ | ---------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **Jekyll**         | Latest Stable          | Static site generation and blog management                                                                     |
+| **Ruby**           | Environment Dependent  | Jekyll runtime and dependency environment                                                                      |
+| **Liquid**         | Jekyll-integrated      | Templates, loops, conditions, and data rendering                                                               |
+| **HTML5**          | HTML Living Standard   | Website structure and content                                                                                  |
+| **CSS3**           | CSS3                   | Styling, responsive layouts, and visual design                                                                 |
+| **JavaScript**     | ECMAScript             | Interactive components and client-side functionality                                                           |
+| **YAML**           | YAML 1.2               | Website configuration, structured metadata, and SEO data                                                       |
+| **Bootstrap**      | 5.3.9                  | Responsive layouts and interface components                                                                    |
+| **Font Awesome**   | 7.3.1                  | Icons used in navigation and blog sections                                                                     |
+| **jQuery**         | 4.0.0                  | JavaScript utilities for legacy and custom scripts                                                             |
+| **Translate.js**   | Latest Available (CDN) | Full-page website translation into supported languages. [GitHub Repository](https://github.com/xnx3/translate) |
+| **LocalStorage**   | Web Storage API        | Storing saved articles in the browser                                                                          |
+| **Web Share API**  | Browser API            | Native content sharing where supported                                                                         |
+| **Clipboard API**  | Browser API            | Copying blog links                                                                                             |
+| **Web Speech API** | Browser API            | Browser-based multilingual Read Aloud functionality                                                            |
+| **XML**            | XML 1.0                | RSS feed generation                                                                                            |
+| **Git & GitHub**   | Latest Stable          | Version control and repository management                                                                      |
+| **GitHub Pages**   | Managed Platform       | Website hosting and deployment                                                                                 |
 
 ---
 
@@ -331,11 +331,28 @@ The Notice Board provides a centralized space for viewing the latest updates acr
 - Integrates the generated JSON with the Jekyll-based Picture Gallery for dynamically displaying clickable image thumbnails.
 - Eliminates the need to manually maintain gallery image entries whenever new blog posts are added.
 
-**Automation Script:** Extract_YML_Images_Link.py\
-**Script Source:** [GitHub – Extract_YML_Images_Link.py](https://github.com/madhurimarawat/Madhurima-Mindscape/blob/main/Extract_YML_Images_Link.py?utm_source=chatgpt.com)
+**Automation Script:** Extract_YML_Images_Link.py
+**Script Source:** [GitHub – Extract_YML_Images_Link.py](https://github.com/madhurimarawat/Madhurima-Mindscape/blob/main/Extract_YML_Images_Link.py)
 
-**Output File:** `_data/json/images_preview_links.json`\
+**Output File:** `_data/json/images_preview_links.json`
 **Requirement:** PyYAML (`pip install PyYAML`)
+
+### **17. Dynamic Related Stories Recommendations**
+
+- Introduces a Related Stories section at the end of every blog post using the `_layouts/blog.html` layout.
+- Automatically searches all published blog posts across every category to identify relevant articles.
+- Matches posts based on shared tags, allowing recommendations across different categories.
+- Excludes the currently displayed blog post from the recommendations.
+- Displays a maximum of three related articles for each blog post.
+- Shows each recommended article's publication date, title, content preview, and category.
+- Extracts the actual article content for previews while removing HTML markup and normalizing whitespace.
+- Includes direct links to read recommended articles and an Explore All Articles link to browse the complete blog collection.
+- Displays a friendly fallback message when no matching articles are available.
+- Reuses the existing responsive story card styling for a consistent design across the website.
+- Dynamically generates recommendations through Jekyll Liquid without requiring manually maintained related-post entries.
+
+**Implementation File:** `_layouts/blog.html`
+**Feature:** Automated, tag-based related article recommendations.
 
 ---
 
@@ -343,16 +360,16 @@ The Notice Board provides a centralized space for viewing the latest updates acr
 
 Articles on Madhurima Mindscape are organized into the following categories:
 
-| Category | Description |
-|---|---|
-| **Introduction** | Personal introduction, background, and an overview of the blog |
-| **Personal Insights** | Reflections, personal experiences, life lessons, and practical wisdom |
-| **Tech Insights** | Technology-related ideas, developer perspectives, digital creativity, and reflections on programming |
+| Category                       | Description                                                                                                   |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| **Introduction**               | Personal introduction, background, and an overview of the blog                                                |
+| **Personal Insights**          | Reflections, personal experiences, life lessons, and practical wisdom                                         |
+| **Tech Insights**              | Technology-related ideas, developer perspectives, digital creativity, and reflections on programming          |
 | **Tech Tutorials & Resources** | Practical technology tutorials, development guides, GitHub tips, Jekyll resources, and technical walkthroughs |
-| **Project Diaries** | Development experiences, project journeys, and behind-the-scenes documentation |
-| **Creative Clicks** | Photography, visual storytelling, and creative exploration through images |
-| **Poem Perspectives** | Poetry, poetic interpretations, literary analysis, and creative perspectives |
-| **Literature Lore** | Exploration and analysis of novels, plays, literary works, their themes, characters, and underlying ideas |
+| **Project Diaries**            | Development experiences, project journeys, and behind-the-scenes documentation                                |
+| **Creative Clicks**            | Photography, visual storytelling, and creative exploration through images                                     |
+| **Poem Perspectives**          | Poetry, poetic interpretations, literary analysis, and creative perspectives                                  |
+| **Literature Lore**            | Exploration and analysis of novels, plays, literary works, their themes, characters, and underlying ideas     |
 
 Each article is stored in its corresponding category directory inside Jekyll's `_posts` directory.
 
@@ -379,14 +396,14 @@ The features are integrated into blog posts through reusable Jekyll includes, so
 
 Alongside published articles, the project includes separate pages for browsing and managing blog content.
 
-| Tool | Functionality |
-|---|---|
-| **Explore the Blog** | Browse articles through preview images, titles, and descriptions |
-| **Saved Articles** | View and manage bookmarked blog posts |
-| **Blog Insights** | Explore article categories, tags, and associated metadata |
-| **Blog Templates** | Access reusable content templates with structured metadata |
-| **Notice Board** | Stay updated with the latest blog announcements, newly introduced features, and website updates |
-| **Picture Gallery** | Explore preview images from blog posts, with clickable thumbnails linking directly to their corresponding articles |
+| Tool                 | Functionality                                                                                                      |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| **Explore the Blog** | Browse articles through preview images, titles, and descriptions                                                   |
+| **Saved Articles**   | View and manage bookmarked blog posts                                                                              |
+| **Blog Insights**    | Explore article categories, tags, and associated metadata                                                          |
+| **Blog Templates**   | Access reusable content templates with structured metadata                                                         |
+| **Notice Board**     | Stay updated with the latest blog announcements, newly introduced features, and website updates                    |
+| **Picture Gallery**  | Explore preview images from blog posts, with clickable thumbnails linking directly to their corresponding articles |
 
 These tools are maintained separately from published articles in the `blog-tools` directory.
 
@@ -429,17 +446,17 @@ The project includes a sitemap to help search engines discover website pages and
 
 Jekyll provides the structure used to manage content and generate the website. The project separates articles, data, layouts, reusable components, and frontend assets into different directories.
 
-| Directory | Responsibility |
-|---|---|
-| `_posts` | Published blog articles organized by category |
-| `_data` | Structured YAML metadata and website data |
-| `_layouts` | Reusable page layouts |
-| `_includes` | Reusable HTML components and section imports |
-| `blog-tools` | Standalone blog tools and utilities |
-| `css` | Stylesheets for individual sections and components |
-| `js` | JavaScript functionality and interactions |
-| `images` | Blog illustrations, photographs, and website assets |
-| `website_snapshots` | Screenshots and animated website previews |
+| Directory           | Responsibility                                      |
+| ------------------- | --------------------------------------------------- |
+| `_posts`            | Published blog articles organized by category       |
+| `_data`             | Structured YAML metadata and website data           |
+| `_layouts`          | Reusable page layouts                               |
+| `_includes`         | Reusable HTML components and section imports        |
+| `blog-tools`        | Standalone blog tools and utilities                 |
+| `css`               | Stylesheets for individual sections and components  |
+| `js`                | JavaScript functionality and interactions           |
+| `images`            | Blog illustrations, photographs, and website assets |
+| `website_snapshots` | Screenshots and animated website previews           |
 
 ### 1. Content Management with `_posts`
 
@@ -466,13 +483,13 @@ Each published article has a corresponding YAML metadata file, organized using t
 
 The `_layouts` directory contains the page layouts used across the website.
 
-| Layout | Purpose |
-|---|---|
-| `blog.html` | Common layout for individual blog posts |
-| `explore-the-blog.html` | Layout for the Explore the Blog page |
-| `blog-insights.html` | Layout for the Blog Insights dashboard |
-| `index.html` | Homepage layout |
-| `404.html` | Custom error page layout |
+| Layout                  | Purpose                                 |
+| ----------------------- | --------------------------------------- |
+| `blog.html`             | Common layout for individual blog posts |
+| `explore-the-blog.html` | Layout for the Explore the Blog page    |
+| `blog-insights.html`    | Layout for the Blog Insights dashboard  |
+| `index.html`            | Homepage layout                         |
+| `404.html`              | Custom error page layout                |
 
 ### 4. Reusable Components with `_includes`
 
