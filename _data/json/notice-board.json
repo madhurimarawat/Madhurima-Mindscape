@@ -1,6 +1,17 @@
 {
   "notices": [
     {
+      "date": "2026-12-01",
+      "blogs": [],
+      "features": [
+        {
+          "title": "Introduced Related Stories Recommendations",
+          "text": "Added a Related Stories section at the end of every blog article to help readers discover relevant content. Dynamically searches posts across all categories using shared tags, excludes the current article, and displays up to three matching recommendations. Each recommendation includes its publication date, title, content preview, category, and a direct reading link, with a friendly message when no matches are available.",
+          "icon": "fas fa-book-reader"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "blogs": [
         {

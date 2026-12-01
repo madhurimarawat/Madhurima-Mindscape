@@ -2,7 +2,7 @@
 *********************************************************************************************
 * File: blog.html
 * Author: Madhurima Rawat
-* Date: November 24, 2026
+* Date: December 01, 2026
 * Description: Defines the shared layout for all blog pages, automatically positioning
 *              the Post Actions component immediately after the blog's top section.
 * Version: 1.0
@@ -43,6 +43,149 @@
         {{ content | split: '</top>' | last }}
 
     </main>
+
+    <section class="blog-insights">
+        <!-- ==========================================================================
+     RELATED STORIES
+
+     Searches all published articles across every category and identifies
+     articles that share at least one tag with the current article.
+
+     Features:
+     - Excludes the currently displayed article.
+     - Matches articles using their tags, regardless of category.
+     - Displays a maximum of three matching articles.
+     - Shows each recommended article's category instead of its tags.
+     - Extracts the actual article content for the preview.
+     ========================================================================== -->
+
+        {% assign displayed_posts = 0 %}
+
+        <div class="related-stories">
+
+            <!-- Related Stories Heading -->
+
+            <div class="insights-section-heading">
+                <div>
+                    <h3>You might also enjoy</h3>
+                    <p>Discover more stories related to your interests.</p>
+                </div>
+                <a href="{{ '/explore-the-blog' | relative_url }}" class="view-all-stories">
+                    Explore all articles <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+
+            <!-- Related Articles Grid -->
+
+            <div class="latest-stories-grid">
+
+                {% for post in site.posts %}
+
+                <!-- Exclude the Current Article -->
+
+                {% if post.url != page.url %}
+
+                <!-- Count Tags Shared with the Current Article -->
+
+                {% assign matching_tags = 0 %}
+
+                {% for tag in page.tags %}
+
+                {% if post.tags contains tag %}
+                {% assign matching_tags = matching_tags | plus: 1 %}
+                {% endif %}
+
+                {% endfor %}
+
+
+                <!-- Display Articles with at Least One Matching Tag -->
+
+                {% if matching_tags > 0 and displayed_posts < 3 %} <article class="latest-story-card">
+
+                    <!-- Article Publication Date -->
+
+                    <span class="story-date">
+                        <i class="far fa-calendar-alt"></i>
+                        {{ post.date | date: "%B %d, %Y" }}
+                    </span>
+
+
+                    <!-- Article Title -->
+
+                    <h4>
+                        <a href="{{ post.url | relative_url }}">
+                            {{ post.title }}
+                        </a>
+                    </h4>
+
+
+                    <!-- Extract Actual Article Content -->
+
+                    {% assign clean_content = post.content
+                    | split: '</top>'
+                    | last
+                    | strip_html
+                    | normalize_whitespace
+                    | strip
+                    %}
+
+                    <!-- Article Excerpt -->
+
+                    {% if clean_content != "" %}
+                    <p>
+                        {{ clean_content | truncate: 130 }}
+                    </p>
+                    {% endif %}
+
+
+                    <!-- Article Category -->
+
+                    {% if post.categories.size > 0 %}
+
+                    <span class="story-category">
+                        <i class="fas fa-folder-open"></i>
+                        {{ post.categories | first }}
+                    </span>
+
+                    {% endif %}
+
+
+                    <!-- Read Article Link -->
+
+                    <a href="{{ post.url | relative_url }}" class="read-story">
+                        Read article <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    </article>
+
+                    <!-- Update the Number of Displayed Articles -->
+
+                    {% assign displayed_posts = displayed_posts | plus: 1 %}
+
+                    {% endif %}
+
+                    {% endif %}
+
+                    {% endfor %}
+
+            </div>
+
+
+            <!-- Empty State: No Matching Articles -->
+
+            {% if displayed_posts == 0 %}
+
+            <p class="no-stories">
+                More stories are coming soon!
+            </p>
+
+            {% endif %}
+
+        </div>
+
+
+    </section>
 
     <!-- Automatic Table of Contents -->
     <nav id="blog-toc" class="blog-toc" aria-label="Table of Contents">

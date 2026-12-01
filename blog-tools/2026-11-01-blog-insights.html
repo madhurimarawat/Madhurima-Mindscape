@@ -8,7 +8,7 @@ seo: blog-tools/blog-insights
 *********************************************************************************************
 * File: blog-insights.html
 * Author: Madhurima Rawat
-* Date: November 27, 2026
+* Date: December 01, 2026
 *
 * Description:
 * Displays the Blog Insights dashboard of Madhurima Mindscape.
@@ -182,7 +182,7 @@ seo: blog-tools/blog-insights
                 <p>A few of the most recent things I've been writing about.</p>
             </div>
 
-            <a href="{{ '/blogs' | relative_url }}" class="view-all-stories">
+            <a href="{{ '/explore-the-blog' | relative_url }}" class="view-all-stories">
                 Explore all articles <i class="fas fa-arrow-right"></i>
             </a>
         </div>
@@ -204,11 +204,22 @@ seo: blog-tools/blog-insights
                     </a>
                 </h4>
 
-                {% if post.excerpt %}
+                <!-- Extract Only Actual Article Content -->
+
+                {% assign clean_content = post.content
+                | split: '</top>'
+                | last
+                | strip_html
+                | normalize_whitespace
+                | strip
+                %}
+
+                {% if clean_content != "" %}
                 <p>
-                    {{ post.excerpt | strip_html | normalize_whitespace | truncate: 130 }}
+                    {{ clean_content | truncate: 130 }}
                 </p>
                 {% endif %}
+
 
                 {% if post.categories.size > 0 %}
                 <span class="story-category">

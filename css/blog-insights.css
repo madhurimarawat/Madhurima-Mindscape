@@ -3,7 +3,7 @@
 * File: blog-insights.css
 * Description: Styles the Blog Insights page of Madhurima Mindscape.
 * Design: Minimal, warm, elegant and responsive.
-* Date: 27 November, 2026
+* Date: December 01, 2026
 *********************************************************************************************
 */
 
@@ -92,9 +92,10 @@
 .insights-section-heading {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 20px;
     margin-bottom: 23px;
+    position: relative;
 }
 
 .insights-section-heading>div {
@@ -199,10 +200,12 @@
 /* Latest Stories */
 
 .latest-stories {
-    margin-bottom: 50px;
+    margin-bottom: 1px;
 }
 
 .view-all-stories {
+    position: absolute;
+    right: 0;
     flex-shrink: 0;
     color: var(--insight-accent);
     font-size: 13px;

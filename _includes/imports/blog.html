@@ -27,7 +27,7 @@
 
   Version: 1.0
 
-  Date: November 24, 2026
+  Date: December 01, 2026
 -->
 
 <!-- Split the SEO path into its category and YAML filename. -->
@@ -165,7 +165,14 @@
 <!-- For Translation -->
 <link rel="stylesheet" href="{{ 'css/translate.css' | relative_url }}">
 
-<!-- Load the primary website JavaScript after HTML parsing. -->
+<!-- For Iframe Formatting -->
+<link rel="stylesheet" href="{{'css/iframe-formatting.css' | relative_url }}">
+
+<!-- Blog Insights stylesheet -->
+<link rel="stylesheet" href="{{ '/css/blog-insights.css' | relative_url }}">
+
+<!-- Load the primary website JavaScript after HTML
+  parsing. -->
 <script defer src="{{ 'js/index.js' | relative_url }}"></script>
 
 <!-- Load the JavaScript responsible for blog post actions. -->
