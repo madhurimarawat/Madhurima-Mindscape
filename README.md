@@ -70,7 +70,7 @@ This is a personal blogging platform where I document my journey, share knowledg
   </a>
 
   <!-- Blogs (manual) -->
-  <img src="https://img.shields.io/badge/Blogs-47-%23ff7653?style=for-the-badge&labelColor=%23456b84&logo=bookstack&logoColor=white" alt="Blogs Count">
+  <img src="https://img.shields.io/badge/Blogs-51-%23ff7653?style=for-the-badge&labelColor=%23456b84&logo=bookstack&logoColor=white" alt="Blogs Count">
 
  <!-- Supported Languages (manual) -->
 <img src="https://img.shields.io/badge/Languages-73-%2398FFCC?style=for-the-badge&labelColor=%23456b84&logo=googletranslate&logoColor=white" alt="Supported Languages Count">
@@ -177,6 +177,7 @@ Poetry, literary reflections, and interpretations of meaningful works.
 - **Full-Page Website Translation:** Translates the entire website into 73 supported languages, allowing visitors to read content in their preferred language.
 - **Multilingual Read Aloud:** Provides text-to-speech with language-specific voices, automatic voice fallback, word highlighting, synchronized scrolling, and pause/resume controls.
 - **Dynamic Picture Gallery:** Automatically extracts and displays unique images from YAML files, generates filename-based permalinks, sorts images by publication date (newest first), and presents clickable thumbnails in a responsive glassmorphic gallery with soft lavender glow and hover animations.
+- **Dynamic Related Stories:** Automatically discovers related blog posts across all categories through shared tags, excludes the current post, and displays up to three recommendations with publication dates, content previews, categories, and direct links at the end of every blog post.
   
 ---
 
