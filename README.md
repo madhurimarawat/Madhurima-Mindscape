@@ -178,6 +178,7 @@ Poetry, literary reflections, and interpretations of meaningful works.
 - **Multilingual Read Aloud:** Provides text-to-speech with language-specific voices, automatic voice fallback, word highlighting, synchronized scrolling, and pause/resume controls.
 - **Dynamic Picture Gallery:** Automatically extracts and displays unique images from YAML files, generates filename-based permalinks, sorts images by publication date (newest first), and presents clickable thumbnails in a responsive glassmorphic gallery with soft lavender glow and hover animations.
 - **Dynamic Related Stories:** Automatically discovers related blog posts across all categories through shared tags, excludes the current post, and displays up to three recommendations with publication dates, content previews, categories, and direct links at the end of every blog post.
+- **Interactive Homepage Guided Tour:** Adds a floating Tour button above the language button, allowing visitors to explore the homepage through a Shepherd.js v16 walkthrough covering navigation, themes, carousel features, blog categories, and website sections.
   
 ---
 
