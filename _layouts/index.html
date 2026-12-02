@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!--
+*********************************************************************************************
+* File: index.html
+* Author: Madhurima Rawat
+* Date: December 02, 2026
+*********************************************************************************************
+-->
+
 <head>
 
     {% include imports/index.html %}
@@ -19,6 +27,12 @@
 
 <!-- Footer Section -->
 <div id="footer-container">{% include components/footer.html %}</div>
+
+<!-- Floating Tour Button -->
+<button id="tour-toggle" class="tour-toggle ignore" type="button">
+    <i class="fa-solid fa-route tour-icon"></i>
+    <span class="tour-text">Tour</span>
+</button>
 
 <!-- Language Toggle Button -->
 <button id="language-toggle" class="language-toggle ignore" type="button">
