@@ -93,6 +93,7 @@ Madhurima Mindscape uses Jekyll for static site generation and frontend technolo
 | **XML**            | XML 1.0                | RSS feed generation                                                                                            |
 | **Git & GitHub**   | Latest Stable          | Version control and repository management                                                                      |
 | **GitHub Pages**   | Managed Platform       | Website hosting and deployment                                                                                 |
+| **Shepherd.js**  | v16                                   | Creates interactive, step-by-step guided website tours      |           
 
 ---
 
@@ -355,6 +356,30 @@ The Notice Board provides a centralized space for viewing the latest updates acr
 
 **Implementation File:** `_layouts/blog.html`
 **Feature:** Automated, tag-based related article recommendations.
+
+### **18. Shepherd.js Guided Website Tour**
+
+- Introduces an interactive, step-by-step guided tour of Madhurima Mindscape using Shepherd.js v16.
+- Adds a floating **Tour** button with a Font Awesome route icon to allow visitors to launch the tour whenever they wish.
+- Welcomes visitors by introducing the website header, identity, and purpose.
+- Explains the theme selector and its available themes, including Default, Sunset Vibes, Ocean Breeze, Lavender Dream, and Mysterious Night.
+- Introduces the main navigation links, including Home, Saved Articles, and Blogs.
+- Presents the Special Features Carousel and explains its navigation arrows, indicators, and highlighted website features.
+- Introduces the 12 clickable blog category icons and explains how each icon provides direct access to its corresponding category.
+- Guides visitors through the carousel's Explore the Blog, Notice Board, Saved Articles, and Blog Insights slides.
+- Introduces the main website sections, including Introduction, Blog Tools, Personal Insights, Tech Insights, Tech Tutorials, Project Diaries, Poem Perspectives, Literature Lore, and Creative Clicks.
+- Highlights relevant website elements using Shepherd.js attachment targets and a modal overlay.
+- Provides Back, Next, and Finish navigation buttons, along with a close button to exit the tour.
+- Automatically scrolls highlighted elements into view using smooth scrolling.
+- Pauses the Bootstrap carousel when the guided tour starts to prevent automatic slide changes.
+- Resumes carousel cycling when the tour is completed or cancelled.
+- Initializes the tour after the DOM has loaded to ensure all required HTML elements are available.
+- Uses ES module imports to load Shepherd.js v16 directly from jsDelivr without requiring a separate classic JavaScript import.
+- Applies custom styling through the existing Shepherd CSS customizations to maintain consistency with the website's theme and design.
+
+**Implementation Files:** `_layouts/index.html`, `js/website-tour.js`, `_includes/components/slider-carousel.html` and `_includes/components/header.html` stylesheet.
+
+**Feature:** Interactive, Shepherd.js-powered guided website tour.
 
 ---
 
