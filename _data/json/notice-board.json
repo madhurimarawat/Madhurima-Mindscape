@@ -1,6 +1,17 @@
 {
   "notices": [
     {
+      "date": "2026-12-02",
+      "blogs": [],
+      "features": [
+        {
+          "title": "Introduced Shepherd.js Guided Homepage Tour",
+          "text": "Added a floating Tour button above the language button on the homepage for easy access. Uses Shepherd.js v16 to guide visitors through the website header, navigation, carousel, blog categories, and content sections. Includes Back, Next, Finish, and Close controls, smooth scrolling, and carousel pause/resume functionality.",
+          "icon": "fas fa-route"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "blogs": [],
       "features": [

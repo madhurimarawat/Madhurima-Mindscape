@@ -21,7 +21,7 @@
   - jQuery 4.0.0 (for legacy/custom scripts)
 
   Version: 2.1
-  Last Updated: November 24, 2026
+  Last Updated: December 02, 2026
 *********************************************************************************************
 -->
 
@@ -129,6 +129,9 @@
 <!-- Main website stylesheet. -->
 <link rel="stylesheet" href="{{ 'css/index.css' | relative_url }}">
 
+<!-- Themes website stylesheet. -->
+<link rel="stylesheet" href="{{ 'css/themes.css' | relative_url }}">
+
 <!-- Hero section stylesheet. -->
 <link rel="stylesheet" href="{{ 'css/icon-hero-section.css' | relative_url }}">
 
@@ -137,6 +140,10 @@
 
 <!-- For Translation -->
 <link rel="stylesheet" href="{{ 'css/translate.css' | relative_url }}">
+
+<!-- Shepherd.js stylesheet -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/shepherd.js@16/dist/css/shepherd.css" />
+
 
 <!-- ========================================= -->
 <!-- JAVASCRIPT                                -->
@@ -163,3 +170,6 @@
 
 <!-- For Translation -->
 <script defer src="{{ 'js/translate.js' | relative_url }}"></script>
+
+<!-- Website guided tour -->
+<script type="module" src="{{ '/js/website-tour.js' | relative_url }}"></script>

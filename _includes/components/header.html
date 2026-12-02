@@ -2,7 +2,7 @@
 *********************************************************************************************
 * File: header.html
 * Author: Madhurima Rawat
-* Date: October 30, 2026
+* Date: December 02, 2026
 * Description: This is the header section of Madhurima Rawat's personal website "Madhurima Mindscape".
 *              The header contains the main title of the site, a tagline, and a dropdown menu to 
 *              select various theme options for the website background. It also includes links to 
@@ -21,12 +21,12 @@
 *********************************************************************************************
 -->
 
-<header class="header">
+<header class="header" id="tour-header">
     <h1>Madhurima Mindscape</h1>
     <p>Modules, Materials, Moments, Memories, and More</p>
 
     <!-- Select Theme Button Positioned to the Side -->
-    <div class="dropdown">
+    <div class="dropdown" id="tour-dropdown-themes">
         <a href="#" class="dropdown-toggle">
             🎨 Select Theme
         </a>
@@ -41,10 +41,11 @@
     </div>
 
     <!-- Home Link -->
-    <a href="{{ site.baseurl }}/" class="header-link">🏡 Home</a>
+    <a href="{{ site.baseurl }}/" class="header-link" id="tour-home">🏡 Home</a>
     <!-- Saved Link -->
-    <a href="{{ site.baseurl }}/saved-articles" class="header-link" target="_blank">📑 Saved</a>
+    <a href="{{ site.baseurl }}/saved-articles" class="header-link" target="_blank" id="tour-saved-articles">📑
+        Saved</a>
     <!-- GitHub Link -->
-    <a href="{{ site.baseurl }}/explore-the-blog" class="header-link" target="_blank">📂 Blogs</a>
+    <a href="{{ site.baseurl }}/explore-the-blog" class="header-link" target="_blank" id="tour-blogs">📂 Blogs</a>
 
 </header>
